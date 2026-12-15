@@ -4,3 +4,6 @@
 __pycache__/
 *.py[cod]
 db.sqlite3
+
+# Collected Django static files
+staticfiles/
